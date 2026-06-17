@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<div>
+<h1>Bienvenido al juego de ahorcado</h1>
+<h2>Tenes 10 intentos para arriesgar letras, y podes arriesgar la palabra 1 vez cuando quieras.<h2>
+    
+<p id="aleatorio">@ViewBag.aleatorio</p>
+
+<div>
+    <p id="intentos">intentos</p>
+    <p id="mensaje">mensaje</p>
+    <p id="vacio">vacio</p>
+    <p> prueba</p>
+    <input type="text" id ="letraAdivinada" placeholder="ingrese aqui la letra que queres adivinar">
+    <button  type="submit" onclick="adivinarLetra()">subir</button> 
+
+    <input type="text" id ="palabraAdivinada" placeholder="ingrese aqui para arriesgar la palabra">
+    <button  type="submit" onclick="adivinarPalabra()">arriesgar</button> 
+</div>
+

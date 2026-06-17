@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "tp 03-ahorcado/1.0.0": {
+        "runtime": {
+          "tp 03-ahorcado.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "tp 03-ahorcado/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

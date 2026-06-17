@@ -1,0 +1,96 @@
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\appsettings.Development.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\appsettings.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.staticwebassets.runtime.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.staticwebassets.endpoints.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.exe
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.deps.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.runtimeconfig.json
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.dll
+Z:\2026\prog\tp 03-ahorcado\bin\Debug\net9.0\tp 03-ahorcado.pdb
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\rpswa.dswa.cache.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.GeneratedMSBuildEditorConfig.editorconfig
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.AssemblyInfoInputs.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.AssemblyInfo.cs
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.csproj.CoreCompileInputs.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.MvcApplicationPartsAssemblyInfo.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.RazorAssemblyInfo.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.RazorAssemblyInfo.cs
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\rjimswa.dswa.cache.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\scopedcss\bundle\tp 03-ahorcado.styles.css
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\scopedcss\projectbundle\tp 03-ahorcado.bundle.scp.css
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\e3c57fxk0g-b9sayid5wm.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\6wlgml7hff-61n19gt1b8.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\h88i1yaf7f-bqjiyaj88i.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\kde6s6ying-c2jlpeoesf.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\2czfonrzo8-erw9l3u2r3.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\po9fsuoail-aexeepp0ev.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\i8e33gymg4-d7shbmvgxk.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\4mz7potjsn-ausgxo2sd3.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\fxabrhbmfi-k8d9w2qqmf.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\mrx9094hje-cosvhxvwiu.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\74dafkmbyv-ub07r2b239.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\rsihxntujb-fvhpjtyr6v.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\3tilwn5oz6-b7pk76d08c.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\gcrbnl6lyc-fsbi9cje9m.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\vkjy7d0z6l-rzd6atqjts.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\58msvkr888-ee0r1s7dh0.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\op1iuffsdj-dxx9fxp4il.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\eysq62dii2-jd9uben2k1.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\zmi6gjgjln-khv3u5hwcm.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\n3hb9vhwv2-r4e9w2rdcm.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\t7hn2s0gmr-lcd1t2u6c8.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\omhqjlarp9-c2oey78nd0.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\imk2310dh6-tdbxkamptv.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\7aq7phluwn-j5mq2jizvt.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\8fvs7w0okr-06098lyss8.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\cak42qlto8-nvvlpmu67g.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\lat84imc8n-s35ty4nyc5.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\pv2f29e6nw-pj5nd1wqec.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\woljh66hir-46ein0sx1k.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\rf3y8xpgbq-v0zj4ognzu.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\puzuflg35q-37tfw0ft22.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\e4fxptub4e-hrwsygsryq.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\09tddd3sqn-pk9g2wxc8p.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\uugslc9atl-ft3s53vfgj.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\gixxs9co6o-6cfz1n2cew.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\xskqjfaa6k-6pdc2jztkx.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\ih7ofsuiko-493y06b0oq.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\qzbx16s6vq-iovd86k7lj.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\84719vems8-vr1egmr9el.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\65bs7c7cnn-kbrnm935zg.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\coa5wlo0in-jj8uyg4cgr.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\bs043u8lw2-y7v9cxd14o.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\zlomyt2pnm-notf2xhcfb.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\0fpiy7nb6j-h1s4sie4z3.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\pv4naznsit-63fj8s7r0e.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\p4n5q9fck7-0j3bgjxly4.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\j8xz73skut-47otxtyo56.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\3uxc1v69ly-4v8eqarkd7.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\v5sujm19b5-356vix0kms.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\wzpbim0mov-83jwlth58m.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\2r26i5ug3h-mrlpezrjn3.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\67bmxhaj2s-lzl9nlhx6b.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\pwzrxz9tux-ag7o75518u.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\pccfyevqrx-x0q3zqp4vz.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\lkf3suagtu-0i3buxo5is.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\simbx6jq3a-o1o13a6vjx.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\8kv0mvqwa7-ttgo8qnofa.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\cm7pabw1ph-2z0ns9nrw6.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\ieh0oyk4h0-muycvpuwrr.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\kqqtuulc9h-87fc7y1x7t.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\embjtxvjm8-mlv21k5csn.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\pfq5ikz3dt-4bysx85h0q.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\t0cmb8m3ht-4bysx85h0q.gz
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\staticwebassets.build.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\staticwebassets.build.json.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\staticwebassets.development.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.dll
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\refint\tp 03-ahorcado.dll
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.pdb
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\tp 03-ahorcado.genruntimeconfig.cache
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\ref\tp 03-ahorcado.dll
+Z:\2026\prog\tp 03-ahorcado\obj\Debug\net9.0\compressed\q8wsfq1v11-8rz9jydqyg.gz
